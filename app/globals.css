@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --background: #090206;
+  --foreground: #ffffff;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-poppins), system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Atmospheric Glow Background */
+.bg-mesh {
+  background: 
+    radial-gradient(circle at 50% 38%, rgba(225, 29, 100, 0.28) 0%, transparent 60%),
+    radial-gradient(circle at 80% 80%, rgba(245, 158, 11, 0.14) 0%, transparent 50%),
+    radial-gradient(circle at 20% 70%, rgba(194, 24, 91, 0.18) 0%, transparent 50%),
+    #090206;
+}
+
+/* Floating Breathing Motion */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 4.5s ease-in-out infinite;
+}
+
+/* Golden & White Shimmer Text */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer-text {
+  background: linear-gradient(
+    90deg,
+    #ffffff 0%,
+    #fef08a 25%,
+    #f59e0b 50%,
+    #fef08a 75%,
+    #ffffff 100%
+  );
+  background-size: 200% auto;
+  color: transparent;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: shimmer 4s linear infinite;
+}
+
+/* Logo glow aura */
+.logo-glow {
+  filter: drop-shadow(0 0 35px rgba(225, 29, 72, 0.45)) drop-shadow(0 0 15px rgba(254, 240, 138, 0.2));
+  transition: filter 0.3s ease;
+}
+
+.logo-glow:hover {
+  filter: drop-shadow(0 0 45px rgba(225, 29, 72, 0.65)) drop-shadow(0 0 25px rgba(254, 240, 138, 0.35));
+}
