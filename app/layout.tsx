@@ -74,19 +74,19 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/logo.png",
-        width: 800,
-        height: 960,
-        alt: "॥ कुर्ल्याचा श्री ॥ अधिकृत बोधचिन्ह",
+        url: "/icon.png",
+        width: 512,
+        height: 512,
+        alt: "॥ कुर्ल्याचा श्री ॥",
       },
     ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: "॥ कुर्ल्याचा श्री ॥ | अधिकृत संकेतस्थळ • Coming Soon",
     description:
       "श्री गणेश क्रीडा मंडळ सार्वजनिक उत्सव मंडळ, कुर्ला (प.), मुंबई - ४०००७०. कुर्ल्याचा श्री अधिकृत संकेतस्थळ लवकरच आपल्या सेवेत.",
-    images: ["/logo.png"],
+    images: ["/icon.png"],
   },
   robots: {
     index: true,
