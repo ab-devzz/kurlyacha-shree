@@ -161,6 +161,27 @@ body {
   box-shadow: 0 2px 14px rgba(217, 119, 6, 0.15);
 }
 
+/* Mandal Name Accent Lines */
+.mandal-line-left {
+  background: linear-gradient(90deg, transparent 0%, rgba(251, 191, 36, 0.85) 100%);
+  box-shadow: 0 0 8px rgba(251, 191, 36, 0.4);
+}
+
+.mandal-line-right {
+  background: linear-gradient(90deg, rgba(251, 191, 36, 0.85) 0%, transparent 100%);
+  box-shadow: 0 0 8px rgba(251, 191, 36, 0.4);
+}
+
+.light .mandal-line-left {
+  background: linear-gradient(90deg, transparent 0%, rgba(180, 83, 9, 0.85) 100%);
+  box-shadow: none;
+}
+
+.light .mandal-line-right {
+  background: linear-gradient(90deg, rgba(180, 83, 9, 0.85) 0%, transparent 100%);
+  box-shadow: none;
+}
+
 /* Social Media Buttons */
 .social-btn {
   background: rgba(255, 255, 255, 0.05);

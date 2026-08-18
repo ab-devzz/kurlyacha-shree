@@ -69,27 +69,27 @@ export default function Home() {
   ];
 
   return (
-    <main className="bg-mesh min-h-screen min-h-[100dvh] flex flex-col items-center justify-between px-3 sm:px-4 py-5 sm:py-7 md:py-10 relative overflow-hidden select-none">
+    <main className="bg-mesh min-h-screen min-h-[100dvh] flex flex-col items-center justify-between px-3 sm:px-4 py-3 sm:py-4 md:py-6 relative overflow-x-hidden select-none box-border">
       {/* Interactive Floating Particles Background Canvas */}
       {mounted && <ParticleCanvas theme={theme} />}
 
       {/* Decorative ambient background radial lights */}
-      <div className="absolute w-[260px] h-[260px] sm:w-[420px] sm:h-[420px] md:w-[540px] md:h-[540px] rounded-full bg-rose-600/15 blur-[80px] sm:blur-[100px] pointer-events-none" />
-      <div className="absolute w-[180px] h-[180px] sm:w-[280px] sm:h-[280px] md:w-[350px] md:h-[350px] rounded-full bg-amber-500/10 blur-[60px] sm:blur-[80px] pointer-events-none" />
+      <div className="absolute w-[260px] h-[260px] sm:w-[420px] sm:h-[420px] md:w-[500px] md:h-[500px] rounded-full bg-rose-600/15 blur-[80px] sm:blur-[100px] pointer-events-none" />
+      <div className="absolute w-[180px] h-[180px] sm:w-[280px] sm:h-[280px] md:w-[320px] md:h-[320px] rounded-full bg-amber-500/10 blur-[60px] sm:blur-[80px] pointer-events-none" />
 
       {/* Header with 100% Mathematically Centered Sacred Shloka & Right-Aligned Theme Toggle */}
-      <header className="w-full max-w-4xl relative flex items-center justify-center z-20 px-2 sm:px-4 py-1">
+      <header className="w-full max-w-4xl relative flex items-center justify-center z-20 px-2 sm:px-4 py-0.5 flex-shrink-0">
         {/* Center-Aligned Sacred Shloka Badge with High-Contrast Devanagari Serif Font */}
-        <div className="shloka-badge inline-flex items-center gap-1.5 sm:gap-2 px-4 py-1 sm:px-5 sm:py-1.5 rounded-full text-xs sm:text-[13px] font-rozha tracking-wider">
-          <span className="text-[10px] text-amber-500">✦</span>
+        <div className="shloka-badge inline-flex items-center gap-1.5 sm:gap-2 px-3.5 py-0.5 sm:px-4.5 sm:py-1 rounded-full text-[11px] sm:text-xs font-rozha tracking-wider">
+          <span className="text-[9px] text-amber-500">✦</span>
           <span>॥ श्री गणेशाय नमः ॥</span>
-          <span className="text-[10px] text-amber-500">✦</span>
+          <span className="text-[9px] text-amber-500">✦</span>
         </div>
 
         {/* Absolute Right-Aligned Theme Toggle Button */}
         <button
           onClick={toggleTheme}
-          className="theme-toggle-btn absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 px-3 py-1.5 rounded-full flex items-center gap-1.5 text-xs font-medium cursor-pointer active:scale-95"
+          className="theme-toggle-btn absolute right-1 sm:right-3 top-1/2 -translate-y-1/2 px-2.5 py-1 sm:px-3 sm:py-1 rounded-full flex items-center gap-1.5 text-[11px] sm:text-xs font-medium cursor-pointer active:scale-95"
           aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}
           title={theme === "dark" ? "Switch to Light Mode" : "Switch to Dark Mode"}
         >
@@ -99,7 +99,7 @@ export default function Home() {
               <svg className="w-3.5 h-3.5 text-amber-300 animate-spin-slow" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M12 2.25a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-1.5 0V3a.75.75 0 0 1 .75-.75ZM7.5 12a4.5 4.5 0 1 1 9 0 4.5 4.5 0 0 1-9 0ZM18.894 6.166a.75.75 0 0 0-1.06-1.06l-1.591 1.59a.75.75 0 1 0 1.06 1.061l1.591-1.59ZM21.75 12a.75.75 0 0 1-.75.75h-2.25a.75.75 0 0 1 0-1.5H21a.75.75 0 0 1 .75.75ZM17.834 18.894a.75.75 0 0 0 1.06-1.06l-1.59-1.591a.75.75 0 1 0-1.061 1.06l1.59 1.591ZM12 18a.75.75 0 0 1 .75.75V21a.75.75 0 0 1-1.5 0v-2.25A.75.75 0 0 1 12 18ZM7.758 17.303a.75.75 0 0 0-1.061-1.06l-1.591 1.59a.75.75 0 0 0 1.06 1.061l1.591-1.59ZM6 12a.75.75 0 0 1-.75.75H3a.75.75 0 0 1 0-1.5h2.25A.75.75 0 0 1 6 12ZM6.697 7.757a.75.75 0 0 0 1.06-1.06l-1.59-1.591a.75.75 0 0 0-1.061 1.06l1.59 1.591Z" />
               </svg>
-              <span className="text-amber-200 text-[11px] hidden xs:inline">Light Mode</span>
+              <span className="text-amber-200 text-[10.5px] hidden xs:inline">Light Mode</span>
             </>
           ) : (
             <>
@@ -107,43 +107,41 @@ export default function Home() {
               <svg className="w-3.5 h-3.5 text-rose-800" fill="currentColor" viewBox="0 0 24 24">
                 <path fillRule="evenodd" d="M9.528 1.718a.75.75 0 0 1 .162.819A8.97 8.97 0 0 0 9 6a9 9 0 0 0 9 9 8.97 8.97 0 0 0 3.463-.69.75.75 0 0 1 .981.98 10.503 10.503 0 0 1-9.694 6.46c-5.799 0-10.5-4.7-10.5-10.5 0-4.368 2.667-8.112 6.46-9.694a.75.75 0 0 1 .818.162Z" clipRule="evenodd" />
               </svg>
-              <span className="text-rose-900 text-[11px] hidden xs:inline">Dark Mode</span>
+              <span className="text-rose-900 text-[10.5px] hidden xs:inline">Dark Mode</span>
             </>
           )}
         </button>
       </header>
 
       {/* Main Center Content */}
-      <div className="relative z-10 flex flex-col items-center text-center max-w-lg w-full my-auto py-2">
+      <div className="relative z-10 flex flex-col items-center justify-center text-center max-w-lg w-full my-auto py-1">
         {/* Enhanced Calligraphy Logo */}
-        <div className="animate-float mb-3 sm:mb-5 relative">
-          <div className="relative flex items-center justify-center">
-            <Image
-              src="/logo.png"
-              alt="कुर्ल्याचा श्री - Kurlyacha Shree Logo"
-              width={340}
-              height={410}
-              className="w-44 xs:w-52 sm:w-64 md:w-72 max-h-[30vh] sm:max-h-none h-auto object-contain logo-glow"
-              priority
-            />
-          </div>
+        <div className="animate-float mb-2 sm:mb-3 relative flex items-center justify-center">
+          <Image
+            src="/logo.png"
+            alt="कुर्ल्याचा श्री - Kurlyacha Shree Logo"
+            width={340}
+            height={410}
+            className="h-auto max-h-[35vh] xs:max-h-[38vh] sm:max-h-[42vh] md:max-h-[45vh] w-auto max-w-[85vw] sm:max-w-[380px] md:max-w-[420px] object-contain logo-glow"
+            priority
+          />
         </div>
 
         {/* Mandal Name & Typography */}
-        <div className="space-y-2.5 sm:space-y-3 w-full">
+        <div className="space-y-2 sm:space-y-2.5 w-full">
           {/* Mandal Name & Compact Address Header */}
           <div className="flex flex-col items-center gap-1.5 w-full px-1">
-            <div className="flex items-center justify-center gap-2 sm:gap-2.5 w-full">
-              <span className="hidden xs:block h-[1px] w-5 sm:w-10 bg-gradient-to-r from-transparent to-amber-400/50 flex-shrink-0" />
-              <h2 className="text-[12.5px] xs:text-sm sm:text-base font-medium tracking-wide leading-snug font-devanagari" style={{ color: "var(--mandal-color)" }}>
+            <div className="flex items-center justify-center gap-2 sm:gap-3 w-full">
+              <span className="h-[1.5px] w-6 sm:w-10 md:w-14 mandal-line-left flex-shrink-0 rounded-full" />
+              <h2 className="text-[12px] xs:text-sm sm:text-base font-medium tracking-wide leading-snug font-devanagari whitespace-nowrap" style={{ color: "var(--mandal-color)" }}>
                 श्री गणेश क्रीडा मंडळ सार्वजनिक उत्सव मंडळ
               </h2>
-              <span className="hidden xs:block h-[1px] w-5 sm:w-10 bg-gradient-to-l from-transparent to-amber-400/50 flex-shrink-0" />
+              <span className="h-[1.5px] w-6 sm:w-10 md:w-14 mandal-line-right flex-shrink-0 rounded-full" />
             </div>
 
             {/* Compact Address Badge */}
             <div 
-              className="inline-flex items-center justify-center gap-1.5 px-3 py-1 rounded-full text-[10.5px] sm:text-xs tracking-normal backdrop-blur-sm shadow-sm max-w-full sm:max-w-md mx-auto leading-normal"
+              className="inline-flex items-center justify-center gap-1.5 px-3 py-0.5 sm:py-1 rounded-full text-[10.5px] sm:text-xs tracking-normal backdrop-blur-sm shadow-sm max-w-full sm:max-w-md mx-auto leading-normal"
               style={{ 
                 backgroundColor: "var(--pill-bg)", 
                 borderColor: "var(--pill-border)", 
@@ -182,7 +180,7 @@ export default function Home() {
           </h1>
 
           <p 
-            className="text-xs xs:text-sm sm:text-base font-light tracking-wide max-w-xs sm:max-w-sm mx-auto leading-relaxed px-2"
+            className="text-[11.5px] xs:text-xs sm:text-sm md:text-[15px] font-light tracking-wide mx-auto leading-relaxed px-2 whitespace-nowrap"
             style={{ color: "var(--text-secondary)" }}
           >
             कुर्ल्याचा श्री अधिकृत संकेतस्थळ लवकरच आपल्या सेवेत.
@@ -190,7 +188,7 @@ export default function Home() {
         </div>
 
         {/* Social & Community Links */}
-        <div className="mt-5 sm:mt-7 flex items-center justify-center gap-3 sm:gap-3.5">
+        <div className="mt-3.5 sm:mt-5 flex items-center justify-center gap-3 sm:gap-3.5">
           {socialLinks.map((social) => (
             <a
               key={social.name}
@@ -208,9 +206,9 @@ export default function Home() {
         </div>
       </div>
 
-      {/* Footer & Creator Credit */}
+      {/* Footer & Creator Credit - Always Visible in Viewport Without Scrolling */}
       <footer 
-        className="relative z-10 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2 text-[10.5px] sm:text-xs tracking-wide font-light pt-3 sm:pt-5 text-center"
+        className="relative z-10 flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-2 text-[10.5px] sm:text-xs tracking-wide font-light pt-1 sm:pt-2 pb-0.5 text-center flex-shrink-0"
         style={{ color: "var(--footer-color)" }}
       >
         <span>© {new Date().getFullYear()} कुर्ल्याचा श्री. All rights reserved.</span>
