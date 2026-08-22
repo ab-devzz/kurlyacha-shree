@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Poppins, Rozha_One, Noto_Sans_Devanagari } from "next/font/google";
+import { Poppins, Rozha_One, Gotu } from "next/font/google";
 import "./globals.css";
 
 const poppins = Poppins({
@@ -14,10 +14,10 @@ const rozhaOne = Rozha_One({
   variable: "--font-rozha",
 });
 
-const notoDevanagari = Noto_Sans_Devanagari({
-  weight: ["400", "500", "600", "700", "800"],
+const gotu = Gotu({
+  weight: "400",
   subsets: ["latin", "devanagari"],
-  variable: "--font-noto-devanagari",
+  variable: "--font-gotu",
 });
 
 export const viewport: Viewport = {
@@ -142,7 +142,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="mr" className={`${poppins.variable} ${rozhaOne.variable} ${notoDevanagari.variable} h-full antialiased`}>
+    <html lang="mr" className={`${poppins.variable} ${rozhaOne.variable} ${gotu.variable} h-full antialiased`}>
       <head>
         <link rel="icon" href="/icon.png" sizes="512x512" type="image/png" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
