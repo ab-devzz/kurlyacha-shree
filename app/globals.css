@@ -45,12 +45,12 @@ body {
 }
 
 .font-rozha {
-  font-family: var(--font-rozha), var(--font-gotu), serif;
+  font-family: var(--font-rozha), var(--font-poppins), serif;
 }
 
 .font-devanagari,
 .font-gotu {
-  font-family: var(--font-gotu), var(--font-poppins), sans-serif;
+  font-family: var(--font-poppins), sans-serif;
 }
 
 /* Atmospheric Interactive Animated Mesh */
